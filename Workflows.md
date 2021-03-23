@@ -1,12 +1,8 @@
-| Attribute       | Comment |
-|:--------------- |:------- |
-| workflow_id     |         |
-| workflow_name   |         |
-| workflow_run_id |         |
-| commit_message  |         |
-| commit_author   |         |
-| commit_sha      |         |
-| commit_branch   |         |
-| state           |         |
-| conclusion      |         |
-| author          |         |
+| Attribute       | Comment              |
+|:--------------- |:-------------------- |
+| workflow_id     | workflow id          |
+| workflow_name   | workflow name        |
+| workflow_run_id | run id               |
+| commit_sha      | unique sha of commit |
+| state           | completed/running    |
+| conclusion      | failure/success      |
