@@ -3,6 +3,7 @@
 The wiki pages describe the aggregated content of the Pandas Data Frames for:
 
 * [Versions](https://github.com/TUBAF-IFI-DiPiT/github2pandas/wiki/Versions) (Commits/Edits),
-* Issues,
+* [Issues](https://github.com/TUBAF-IFI-DiPiT/github2pandas/wiki/Issues),
+* [Pull Reuests](https://github.com/TUBAF-IFI-DiPiT/github2pandas/wiki/Pull-Requests),
+* [Users](https://github.com/TUBAF-IFI-DiPiT/github2pandas/wiki/Users),
 * [Workflows](https://github.com/TUBAF-IFI-DiPiT/github2pandas/wiki/Workflows),
-* Pull-Requests.
