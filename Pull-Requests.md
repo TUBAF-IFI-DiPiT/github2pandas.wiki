@@ -50,7 +50,7 @@
 | content    | Determines the reaction  |
 | created_at | created DateTime         |
 
-# Pull Requests
+# Pull Requests Events
 
 | Attribute       | Comment               |
 |-----------------|-----------------------|
