@@ -1,6 +1,4 @@
-# Versions
-
-## Commits
+# Commits
 
 | Attribute           | Comment         |
 |:------------------- |:--------------- |
@@ -23,7 +21,7 @@
 | commit_message      | ?               |
 
 
-## Edits
+# Edits
 
 | Attribute                   | Comment |
 |:--------------------------- |:------- |
