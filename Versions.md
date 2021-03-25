@@ -2,7 +2,8 @@
 
 | Attribute           | Comment                            |
 |:------------------- |:---------------------------------- |
-| commit_sha          | unique sha of commit                   |
+| commit_sha          | unique sha of commit               |
+| author              | unique user uuid                   | 
 | commited_at         | commited DateTime                  |
 | committer_timezone  |                                    |
 | no_of_modifications | number of files adressed by commit |
