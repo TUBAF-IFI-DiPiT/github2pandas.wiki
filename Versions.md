@@ -10,6 +10,7 @@
 | commit_message      |                                    |
 | parent_sha          |                                    |
 | in_main_branch      | merged to main branch              |
+| tags                | tag name                           |
 | branch_ids          | list of branch ids                 |
 
 # Branches
